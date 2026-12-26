@@ -1,0 +1,8 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "TuDengConjecture.tu_deng_conjecture"
+  ],
+  "enable_nanoda": false
+}

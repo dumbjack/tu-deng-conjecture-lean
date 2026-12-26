@@ -1,0 +1,25 @@
+schema_version: "0.4"
+title: "The Tu-Deng Conjecture"
+description: >
+  Lean 4 formalization by Gemini Neon of the Tu-Deng conjecture
+  (TuDengConjecture.tu_deng_conjecture from google-deepmind/formal-conjectures),
+  following the 2026 proof of Renzhang Liu, Hengyi Luo, and Tianyuan Xie (arXiv:2608.05187v2)
+  via cyclic carry solutions, directional boundaries of principal subsequence ideals,
+  cross-boundary polynomial factorization, lexicographic language modeling, and one-sided deletion.
+authors:
+  - name: "Hong Haomiao (洪浩淼)"
+    github: "dumbjack"
+    email: "281856524+dumbjack@users.noreply.github.com"
+  - name: "Gemini Neon"
+    role: "AI formalization"
+source:
+  repository: "https://github.com/google-deepmind/formal-conjectures"
+  file: "FormalConjectures/Paper/TuDengConjecture.lean"
+  theorems:
+    - "TuDengConjecture.tu_deng_conjecture"
+references:
+  - "Z. Tu and Y. Deng, A conjecture about binary strings and its applications on constructing Boolean functions with optimal algebraic immunity, Des. Codes Cryptogr. 60 (2011), 1-14."
+  - "R. Liu, H. Luo, and T. Xie, A Complete Proof for Tu-Deng Conjecture, arXiv:2608.05187v2 (2026)."
+lean_version: "leanprover/lean4:v4.36.0"
+mathlib_rev: "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+license: "Apache-2.0"
