@@ -4,5 +4,10 @@
   "theorem_names": [
     "TuDengConjecture.tu_deng_conjecture"
   ],
-  "enable_nanoda": false
+  "enable_nanoda": false,
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
 }
